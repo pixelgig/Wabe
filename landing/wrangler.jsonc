@@ -1,0 +1,9 @@
+{
+  "name":"wabe-landing",
+  "main":"worker.mjs",
+  "compatibility_date":"2025-09-01",
+  "workers_dev":false,
+  "routes":[{"pattern":"wabe.pixelgig.top","custom_domain":true}],
+  "kv_namespaces":[{"binding":"RELEASES","id":"1d6773ab554445498d6e133eca37c16f"}],
+  "rules":[{"type":"Text","globs":["**/*.html"],"fallthrough":true}]
+}

@@ -7,7 +7,7 @@
   <a href="https://raw.githubusercontent.com/pixelgig/Wabe/67349d1178944350c446a00ce9865f20d2929137/Wabe-0.1.0-alpha03.apk"><img src="artwork/download.svg" width="278" alt="Download Wabe APK"></a>
 </p>
 <p align="center">
-  <b>0.1.0 Alpha 03</b> · Android 8.0+ · <a href="https://github.com/pixelgig/Wabe/releases/tag/v0.1.0-alpha03">Release notes and checksum</a>
+  <a href="https://wabe.pixelgig.top/">Wabe website</a> · <b>0.1.0 Alpha 03</b> · Android 8.0+ · <a href="https://github.com/pixelgig/Wabe/releases/tag/v0.1.0-alpha03">Release notes and checksum</a>
 </p>
 
 <p align="center">

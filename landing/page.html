@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wabe — Android remote for LG webOS TVs</title>
+<meta name="description" content="Wake your LG webOS TV, move the pointer and launch favorites from your Android phone. Local Wi-Fi, no ads, no account.">
+<link rel="canonical" href="https://wabe.pixelgig.top/">
+<meta name="theme-color" content="#f7f7ff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M4 30Q9 16 14 30T24 30Q29 16 35 36T46 36Q55 7 59 18' stroke='%236542ff' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.55 system-ui,sans-serif;color:#151532;background:#fafaff;--purple:#5835e9}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:none;color:inherit}button:active{transform:scale(.95)}:focus-visible{outline:3px solid #f78c20;outline-offset:4px}svg{display:block;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.85;width:21px;height:21px}nav,.wrap,footer{width:min(1160px,90%);margin:auto}nav,footer,.logo,.row,.cta,.navlinks,.link,.controls,.tabs,.themes{display:flex;align-items:center}nav,footer,.controls{justify-content:space-between}nav{height:88px}header{background:radial-gradient(ellipse at 76% 64%,#c6baff 0%,transparent 43%),linear-gradient(118deg,#fcfcff 15%,#f0efff 69%,#e5e1ff);position:relative;isolation:isolate;overflow:hidden}.logo{font-size:28px;letter-spacing:-1.4px;font-weight:800;gap:9px}.logo svg{width:48px;height:42px;color:#7040fc}.navlinks{gap:34px;font-weight:550;font-size:15px}.link,.cta{gap:10px;justify-content:center}.navlinks a:hover,footer a:hover,details a:hover{color:var(--purple)}.navlinks .link{border:1px solid #24205335;padding:10px 19px;border-radius:50px}.waves{position:absolute;bottom:0;left:0;width:100%;height:88%;z-index:-1;stroke:white;stroke-width:1;opacity:.58}
+.hero{display:grid;grid-template-columns:54% 46%;align-items:center;padding:36px 0 64px}.eyebrow{display:flex;align-items:center;gap:9px;color:var(--purple);font-weight:700;font-size:13px;letter-spacing:1.6px;text-transform:uppercase}h1,h2,h3,p{margin:0}h1{font-size:clamp(56px,5.6vw,80px);letter-spacing:-.071em;line-height:1.02;margin:22px 0 26px;font-weight:760}h1 span{background:linear-gradient(110deg,#435aff,#892ee9);color:transparent;background-clip:text}.lead{font-size:clamp(18px,1.5vw,22px);color:#504f70;max-width:490px;letter-spacing:-.02em}.row{gap:24px;flex-wrap:wrap;margin:34px 0 14px}.cta{border-radius:50px;background:linear-gradient(110deg,#445bff,#762be4);box-shadow:0 10px 26px #6536fb38;color:white;font-weight:650;padding:17px 26px;transition:translate .2s}.cta:hover{translate:0 -2px}.notes{font-weight:600;font-size:15px}.notes:hover{text-decoration:underline}.meta{color:#646082;font-size:14px}.demo{display:grid;justify-items:center;position:relative}.phone{width:300px;padding:17px 17px 13px;border-radius:44px;background:linear-gradient(155deg,#1e2352,#0c0d21);color:#fff;border:6px solid #151523;box-shadow:0 0 0 2px #79778d,0 0 0 4px #302e43,0 25px 44px #29215550,inset 0 0 0 1px #ffffff25;--key:#30355e;--pad:#303660;--keyshadow:#090a2444;transform:rotate(4deg);margin:6px 0 30px;transition:background .3s}
+.phone[data-theme=Pearl]{background:#f4f2ff;color:#1e1b39;--key:#fff;--pad:#fcfbff;--keyshadow:#4a358b25}.phone[data-theme=AMOLED]{background:black;--key:#222227;--pad:#24242a}.phone button,.phone .key,.dial{background:var(--key);box-shadow:0 4px 10px var(--keyshadow),inset 0 1px #ffffff13;display:grid;place-items:center;border-radius:19px;padding:0}.phone svg{width:18px;height:18px}.phone .mark{width:37px;height:29px;color:#9869ff}.screenhead{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:650;margin:0 5px 11px}.dot{display:inline-block;border-radius:100%;background:#22d47d;width:7px;height:7px;margin-right:5px}.key{font-weight:600;font-size:13px}.controls .power{background:#ff3848;color:white;border-radius:50%;height:38px;width:38px}.phone .inputs{width:122px;height:38px;display:flex;justify-content:center;gap:7px}.round{width:38px;height:38px}.rockers{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:13px 0}.rockers .key{height:110px;display:flex;flex-direction:column;justify-content:space-evenly}.rockers button{width:100%;height:34px;background:transparent;box-shadow:none;font-size:24px}.rockers .stack{display:grid;gap:8px}.stack .key{height:51px;font-weight:750;font-size:16px;justify-content:center}.stack small{font-size:9px}.phone .dots{height:5px;width:5px;margin-top:3px;border-radius:50%;background:#18c695;box-shadow:-8px 0 #ff407a,8px 0 #fcaf35,16px 0 #248dfe;translate:-4px}.mini{justify-content:space-evenly}.phone .dial{width:208px;height:208px;background:var(--pad);border-radius:100%;margin:12px auto;position:relative}.dial b{position:absolute;font-size:13px}.dial .center{display:grid;place-items:center;width:80px;height:80px;border-radius:50%;background:linear-gradient(145deg,#6cc3ff,#5349ff 55%,#a522fb);color:white}.center .mark{color:white;width:46px;height:42px}.pair{gap:10px}.pair .key{height:37px;flex:1}.tabs{font-size:10px;justify-content:space-around;margin-top:12px}.tabs span{display:grid;justify-items:center;gap:2px;padding:5px 12px;border-radius:15px}.tabs span:first-child{background:#9261ff32;color:#ac89ff}.phone[data-theme=Pearl] .tabs span:first-child{color:#6535e6}
+.themes{background:#ffffffb3;border-radius:40px;padding:4px;gap:3px;box-shadow:0 5px 20px #392c7520}.themes button{background:transparent;border-radius:30px;font-size:13px;padding:8px 15px;font-weight:600}.themes [aria-pressed=true]{background:#242040;color:white}.caption{font-size:13px;color:#585279;margin-top:8px}
+section.wrap{padding:90px 0}h2{font-size:clamp(36px,4.2vw,58px);line-height:1.07;letter-spacing:-.055em;margin:14px 0 38px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}.grid article{border-top:1px solid #d6d3eb;padding-top:24px}.grid svg{color:var(--purple);height:32px;width:32px}h3{font-size:22px;letter-spacing:-.04em;margin:17px 0 8px}article p,details p{color:#595875}.night{background:#161531;color:#fff}.night .wrap,#faq{display:grid;grid-template-columns:1fr 1.1fr;gap:8%;padding:84px 0}.night .eyebrow{color:#b7a5ff}.night .cta{display:inline-flex}ol{padding:0;list-style:none;counter-reset:item;margin:0}li{counter-increment:item;position:relative;padding:0 0 20px 58px;color:#d5d3e7}li:before{content:counter(item);position:absolute;left:0;border:1px solid #9288cb;border-radius:50%;width:36px;height:36px;display:grid;place-items:center;color:#d9cfff}li strong{display:block;color:white;font-size:19px;margin-bottom:5px}details{border-bottom:1px solid #d9d6e9;padding:19px 0}summary{cursor:pointer;font-weight:650}details p{padding-top:12px}details a{text-decoration:underline}footer{border-top:1px solid #e4e0f6;padding:30px 0;gap:18px;flex-wrap:wrap;font-size:14px}
+@media(max-width:810px){nav{height:73px}.hero{display:flex;flex-direction:column;text-align:center;padding:44px 0;gap:48px}.row,.hero .eyebrow{justify-content:center}.lead{margin:auto}.navlinks{gap:18px}.navlinks a:first-child{display:none}.phone{transform:none}.grid,.night .wrap,#faq{grid-template-columns:1fr;gap:24px}section.wrap,.night .wrap,#faq{padding:55px 0}h2{margin-bottom:16px}.night .cta{margin:10px 0}.waves{height:57%}}
+@media(max-width:530px){.navlinks>a:not(.link){display:none}.navlinks .link{padding:8px 14px}.logo{font-size:24px}.hero{padding-top:30px}h1{font-size:clamp(43px,11.9vw,62px)}.row{gap:16px;margin:26px auto 15px;flex-direction:column}.phone{width:min(300px,91vw)}.themes button{padding:8px 11px}.cta{padding:15px 22px}.meta{font-size:13px}.lead{font-size:17px}.caption{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0"><defs>
+<symbol id="w" viewBox="0 0 64 44"><path d="M5 20Q10 6 15 20T25 20Q30 6 36 26T47 26Q56 -3 60 8" stroke-width="7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="tv" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8"/></symbol>
+<symbol id="on" viewBox="0 0 24 24"><path d="M12 2v10M6 5a9 9 0 1 0 12 0"/></symbol>
+<symbol id="tiles" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+<symbol id="remote" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="4"/><circle cx="12" cy="9" r="3"/><path d="M11 16h2"/></symbol>
+<symbol id="touch" viewBox="0 0 24 24"><path d="M9 13V5a2 2 0 0 1 4 0v5l7 2v6l-3 4h-7l-6-8q0-3 5 0M5 8a6 6 0 1 1 12 0"/></symbol>
+<symbol id="speaker" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9q3 3 0 6M19 6q6 6 0 12"/></symbol>
+</defs></svg>
+<header>
+<svg class="waves" viewBox="0 0 1400 700" preserveAspectRatio="none" aria-hidden="true"><g id="lines"></g></svg>
+<nav aria-label="Main"><a class="logo" href="/"><svg><use href="#w"/></svg>Wabe</a><div class="navlinks"><a href="#features">Features</a><a href="#setup">Setup</a><a href="#faq">FAQ</a><a class="link" href="https://github.com/pixelgig/Wabe">GitHub &rarr;</a></div></nav>
+<main class="hero wrap">
+<div><div class="eyebrow"><svg><use href="#tv"/></svg>For LG webOS TVs</div>
+<h1>Your TV remote.<br><span>In your pocket.</span></h1>
+<p class="lead">Wake your TV, find a show and turn up the volume from your Android phone. Wabe works over local Wi-Fi, without ads or an account.</p>
+<div class="row"><a class="cta" href="/download"><svg><use href="#down"/></svg>Download APK</a><a class="notes" href="%%NOTES%%">Release notes &rarr;</a></div>
+<p class="meta">Android 8.0+ &nbsp; · &nbsp; %%VERSION%%</p></div>
+<div class="demo">
+<div class="phone" data-theme="Aurora" role="group" aria-label="Wabe design preview. Try the volume buttons.">
+<div class="screenhead"><svg class="mark"><use href="#w"/></svg><span><i class="dot"></i> Living Room ⌄</span><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18M7 4v4m10 2v4M9 16v4" /></svg></div>
+<div class="controls"><div class="key power"><svg><use href="#on"/></svg></div><div class="key inputs"><svg viewBox="0 0 24 24"><path d="M8 3v6m8-6v6M5 9h14v3q0 6-7 6t-7-6zM12 18v4"/></svg>Inputs</div><div class="key round" style="font-size:20px"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></div></div>
+<div class="rockers"><div class="key"><button aria-label="Raise preview volume" data-vol="1">+</button><div class="link"><svg><use href="#speaker"/></svg><output aria-live="polite">24</output></div><button aria-label="Lower preview volume" data-vol="-1">−</button></div>
+<div class="stack"><div class="key">123<i class="dots"></i></div><div class="key">☷<small>GUIDE</small></div></div>
+<div class="key"><span><svg viewBox="0 0 24 24"><path d="m5 15 7-7 7 7"/></svg></span>CH<span><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></span></div></div>
+<div class="controls mini"><div class="key round"><svg><use href="#speaker"/><path d="M3 3l18 18"/></svg></div><div class="key round"><svg viewBox="0 0 24 24"><path d="M3 5v14l9-7z" fill="currentColor"/><path d="M16 5v14m5-14v14"/></svg></div><div class="key round"><svg viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="3"/><path d="M5 10h1m3 0h1m3 0h1m3 0h1M8 14h8"/></svg></div></div>
+<div class="dial"><b style="top:15px"><svg viewBox="0 0 24 24" style="transform:rotate(0deg)"><path d="M5 16 12 7 19 16Z" fill="currentColor"/></svg></b><b style="left:18px"><svg viewBox="0 0 24 24" style="transform:rotate(270deg)"><path d="M5 16 12 7 19 16Z" fill="currentColor"/></svg></b><div class="center"><svg class="mark"><use href="#w"/></svg></div><b style="right:18px"><svg viewBox="0 0 24 24" style="transform:rotate(90deg)"><path d="M5 16 12 7 19 16Z" fill="currentColor"/></svg></b><b style="bottom:15px"><svg viewBox="0 0 24 24" style="transform:rotate(180deg)"><path d="M5 16 12 7 19 16Z" fill="currentColor"/></svg></b></div>
+<div class="controls pair"><div class="key"><svg viewBox="0 0 24 24"><path d="M8 4 2 10l6 6M3 10h12a5 5 0 0 1 0 10h-3"/></svg></div><div class="key"><svg viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3z"/></svg></div></div>
+<div class="tabs"><span><svg><use href="#remote"/></svg>Remote</span><span><svg><use href="#touch"/></svg>Touchpad</span><span><svg><use href="#tiles"/></svg>Apps</span></div>
+</div>
+<div class="themes" role="group" aria-label="Preview a theme"><button aria-pressed="false">Pearl</button><button aria-pressed="true">Aurora</button><button aria-pressed="false">AMOLED</button></div>
+<p class="caption">Preview a theme or try the volume buttons.</p>
+</div></main></header>
+<section id="features" class="wrap"><div class="eyebrow">Inside Wabe</div><h2>From standby to showtime.</h2>
+<div class="grid"><article><svg><use href="#on"/></svg><h3>Wake from the home screen</h3><p>Add a power widget or Quick Settings tile. Wabe can send a wake request to a compatible TV while the remote reconnects.</p></article>
+<article><svg><use href="#touch"/></svg><h3>Point, scroll and type</h3><p>Swipe to the touchpad. Drag to move the pointer, tap to select and scroll with two fingers. Type searches on your phone.</p></article>
+<article><svg><use href="#tiles"/></svg><h3>Keep favorites close</h3><p>Open Apps to see what’s installed on your TV. Hold an icon to pin it to your favorites for next time.</p></article></div></section>
+<div class="night"><section class="wrap" id="setup"><div><div class="eyebrow">First connection</div><h2>Pair your phone<br>with your TV.</h2><a class="cta" href="/download"><svg><use href="#down"/></svg>Download APK</a></div>
+<ol><li><strong>Install Wabe on Android</strong>Open the downloaded APK. If prompted, allow your browser to install this app. You can revoke that permission afterward.</li>
+<li><strong>Join the same Wi-Fi</strong>Turn on your LG TV. In Wabe, tap Find my TV and select it. You can also enter its IP address.</li>
+<li><strong>Choose Allow on the TV</strong>Use your physical remote to approve the request. Wabe remembers the TV on this phone.</li></ol></section></div>
+<section id="faq" class="wrap"><div><div class="eyebrow">FAQ</div><h2>Before you tap Power.</h2></div><div>
+<details><summary>Will Wabe work with my TV?</summary><p>Wabe targets LG webOS TVs with secure local remote support on port 3001. Features vary by firmware. The native Inputs key and Bluetooth keyboard mode are experimental.</p></details>
+<details><summary>How do I turn on a sleeping TV?</summary><p>Enable mobile wake or Turn on via Wi-Fi on the TV. In Wabe, open Settings → Wake-on-LAN and check that the TV’s wireless MAC address is saved. Standby behavior depends on your TV and router.</p></details>
+<details><summary>Does it work without internet?</summary><p>Yes, if your local Wi-Fi network is still running. Streaming services may need internet. Pairing keys and saved TV settings stay on your phone.</p></details>
+<details><summary>Where does the download come from?</summary><p>The button links to Wabe’s GitHub download. Check the <a href="%%NOTES%%">release notes</a> for the build and available checksums. Preview builds may have rough edges.</p></details>
+</div></section>
+<footer><a class="logo" href="/"><svg><use href="#w"/></svg>Wabe</a><a href="https://github.com/pixelgig/Wabe/issues">Report an issue &rarr;</a><a href="https://pixelgig.top/">By PixelGig &rarr;</a></footer>
+<script>
+const lines=document.querySelector('#lines');
+for(let i=0;i<32;i++){
+ const line=document.createElementNS('http://www.w3.org/2000/svg','path');
+ line.setAttribute('d','M-20 '+(655+i*4)+' C550 '+(870-i*5)+' 670 '+(140+i*15)+' 1020 '+(310+i*6)+' S1320 '+(170+i*11)+' 1450 '+(70+i*8));
+ lines.append(line);
+}
+const phone=document.querySelector('.phone'),output=document.querySelector('output');
+document.querySelectorAll('.themes button').forEach(b=>b.onclick=()=>{
+ phone.dataset.theme=b.textContent;
+ document.querySelectorAll('.themes button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+});
+document.querySelectorAll('[data-vol]').forEach(b=>b.onclick=()=>output.value=Math.max(0,Math.min(100,+output.value + +b.dataset.vol)));
+</script></body></html>
