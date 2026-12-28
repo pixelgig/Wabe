@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pixelgig/Wabe/releases/download/v0.1.0-alpha03/Wabe-0.1.0-alpha03.apk"><img src="artwork/download.svg" width="278" alt="Download Wabe APK"></a>
+  <a href="https://raw.githubusercontent.com/pixelgig/Wabe/67349d1178944350c446a00ce9865f20d2929137/Wabe-0.1.0-alpha03.apk"><img src="artwork/download.svg" width="278" alt="Download Wabe APK"></a>
 </p>
 <p align="center">
   <b>0.1.0 Alpha 03</b> · Android 8.0+ · <a href="https://github.com/pixelgig/Wabe/releases/tag/v0.1.0-alpha03">Release notes and checksum</a>
@@ -24,7 +24,7 @@ The second goal is simple one-handed control. The directional pad sits low on th
 
 ## First pairing
 
-1. [Download the APK](https://github.com/pixelgig/Wabe/releases/download/v0.1.0-alpha03/Wabe-0.1.0-alpha03.apk) on your Android phone. If Android prompts you, allow installation from the app you used to download Wabe. You can revoke that permission afterward.
+1. [Download the APK](https://raw.githubusercontent.com/pixelgig/Wabe/67349d1178944350c446a00ce9865f20d2929137/Wabe-0.1.0-alpha03.apk) on your Android phone. If Android prompts you, allow installation from the app you used to download Wabe. You can revoke that permission afterward.
 2. Turn on the TV. Connect both devices to the same trusted home Wi-Fi network.
 3. Open **Find my TV** and select the TV. You can also enter its IPv4 address.
 4. Select **Allow** on the television. Repeat for each phone you use.
