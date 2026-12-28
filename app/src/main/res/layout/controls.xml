@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pearl" android:gravity="center">
+<TextView android:id="@+id/lower" android:text="−" android:textSize="26sp" android:textColor="#191929" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center"/>
+<TextView android:id="@+id/power" android:text="⏻" android:textSize="26sp" android:textColor="#EC243F" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center"/>
+<TextView android:id="@+id/mute" android:text="Mute" android:textSize="16sp" android:textColor="#191929" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center"/>
+<TextView android:id="@+id/raise" android:text="+" android:textSize="26sp" android:textColor="#191929" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center"/>
+</LinearLayout>

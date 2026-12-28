@@ -1,0 +1,5 @@
+<resources>
+<string name="app_name">Wabe</string><string name="widget_description">Control TV power</string>
+<color name="pearl">#F6F4FF</color>
+<style name="Theme.Wabe" parent="android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@color/pearl</item></style>
+</resources>

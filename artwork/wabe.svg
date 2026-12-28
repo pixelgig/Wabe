@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-label="Wabe, a local Android remote for LG webOS">
+<defs>
+<linearGradient id="sky" x2="1" y2="1"><stop stop-color="#131432"/><stop offset="1" stop-color="#382773"/></linearGradient>
+<linearGradient id="wave" x2=".8" y2="1"><stop stop-color="#72caff"/><stop offset=".55" stop-color="#6955ff"/><stop offset="1" stop-color="#aa39ff"/></linearGradient>
+<path id="w" d="M-28 -2 Q-23 -16 -18 -2 T-8 -2 Q-3 -16 3 4 T14 4 Q23 -25 27 -14" stroke-width="6" fill="none" stroke-linecap="round"/>
+</defs>
+<rect width="1000" height="340" rx="34" fill="url(#sky)"/>
+<g font-family="Arial, sans-serif" fill="white">
+<use href="#w" transform="translate(112 132) scale(1.7)" stroke="url(#wave)"/>
+<text x="183" y="159" font-size="84" font-weight="bold" letter-spacing="-4">Wabe</text>
+<text x="64" y="221" font-size="28">Your LG webOS remote for Android</text>
+<text x="65" y="267" fill="#c7bffa" font-size="19">Local Wi-Fi   ·   No ads   ·   No account</text>
+</g>
+<g transform="translate(789 170)">
+<circle r="190" fill="none" stroke="#ffffff" opacity=".08"/>
+<circle r="159" fill="none" stroke="#ffffff" opacity=".12"/>
+<circle r="131" fill="#f4f1ff"/>
+<circle r="59" fill="url(#wave)"/>
+<use href="#w" stroke="white" transform="scale(1.25)"/>
+<path d="M-10 -90L0 -104 10 -90Z M-10 90L0 104 10 90Z M90 -10L104 0 90 10Z M-90 -10L-104 0 -90 10Z" fill="#161535"/>
+</g></svg>
